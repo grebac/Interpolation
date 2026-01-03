@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Interpolation.vcxproj" Id="6c3df9f3-ce11-4500-a0cb-dcbc86eea170" />
+</Solution>

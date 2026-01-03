@@ -39,3 +39,6 @@
 
 # debug information files
 *.dwo
+Interpolation
+x64
+.vs
